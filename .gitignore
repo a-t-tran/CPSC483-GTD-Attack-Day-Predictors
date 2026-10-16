@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset (too big for GitHub; download from Kaggle)
+data/*
+!data/README.md
+*.csv
+*.zip
